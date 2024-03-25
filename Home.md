@@ -1,6 +1,7 @@
-# Welcome to the ADM6012 wiki
+#ADM6012 Wiki
 
 This is where all development progress and information on the website will be documented.
+This is where information about the website can be found.
 
 3/25/2024 - initial upload
 
